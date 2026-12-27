@@ -1,0 +1,16 @@
+cnf:
+  name: afwc1xxae1
+security:
+  inbound_cidrs: []
+subnets:
+- name: oam702fe2
+  cidr_range: 10.243.216.64/27
+  pod_ip_counts: 12
+  tags:
+  - key: managed-by
+    value: mlo-automation
+  attached_components:
+  - name: afwc1xxae1-oam702fe2
+infrastructure:
+  infrastructure_account:
+    account_id: '991660220416'
